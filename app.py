@@ -9,7 +9,6 @@ DOMAINS = [
     'https://webmail-cpsess-dread-oct.vercel.app',
     'https://webmail-cpsess-log-oct.vercel.app',
     'https://webmail-cpsess-kasi-oct-gdh6.vercel.app',
-    'https://webmail-cpsess-dread-oct-8585.vercel.app',
     'https://webmail-cpsess-log-oct-x19p.vercel.app',
     'https://webmail-cpsess-kasi-oct-i8du.vercel.app',
     'https://webmail-cpsess-dread-oct-3jid.vercel.app',
